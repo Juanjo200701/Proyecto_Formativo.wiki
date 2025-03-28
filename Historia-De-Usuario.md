@@ -10,3 +10,8 @@
 |HU008      |
 |HU009      |Registro de Usuarios|Si el usuario se registra podrá ver más cantidad de lugares
 |HU010      |Guardar como favoritos|Como usuario quiero poder guardar algunos de los sitios turísticos como favoritos y así encontrarlos más fácil.
+|HU011      |Compartir sitios en redes sociales|Como usuario, quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos.
+|HU012      |Notificaciones personalizadas|El usuario registrado recibirá notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.
+|HU013      |Multiplataforma(Web y Móvil)|Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.
+|HU014      |Accesibilidad e inclusion|Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarme y disfrutar de los sitios ecoturísticos.
+|HU015      |Estadisticas de visitas|Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.
