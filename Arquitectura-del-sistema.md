@@ -1,11 +1,11 @@
-**diagramas generales como:**
+***diagramas generales como:***
 
-**diagrama funcional**
+***diagrama funcional***
 
-**diagrama de componentes**
+***diagrama de componentes***
 
-**diagrama de despliegue**
+***diagrama de despliegue***
 
-**diagrama de clases**
+***diagrama de clases***
 
-**diagrama de flujo**
+***diagrama de flujo***
