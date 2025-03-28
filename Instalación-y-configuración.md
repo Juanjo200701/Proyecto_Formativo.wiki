@@ -1,7 +1,7 @@
-**requerimientos previos**
+***requerimientos previos***
 
-**clonación del repositorio**
+***clonación del repositorio***
 
-**variables de entorno**
+***variables de entorno***
 
-**usos del docker(si aplica)**
+***usos del docker(si aplica)***
