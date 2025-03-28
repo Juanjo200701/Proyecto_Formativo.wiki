@@ -1,2 +1,3 @@
-**documentcion de endpoints(URL especifica de la API)**
+**documentación de endpoints(URL especifica de la API)**
+
 **mensaje asíncronos**
