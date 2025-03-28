@@ -1,3 +1,5 @@
-**Casos de uso principales**
+***Casos de uso principales***
 
 ***Flujo del sistema***
+
+***demostración(capturas de pantalla opcionales)***
