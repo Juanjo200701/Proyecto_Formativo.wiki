@@ -1,17 +1,25 @@
 |    ID     |     NOMBRE          |                    RESUMEN                                                |
 |-----------|---------------------|---------------------------------------------------------------------------|
 | HU001    |Registro de turistas |Como turista, quiero poder registrarme en la página web y la app móvil para acceder a información personalizada.
-| HU002     |Visualización de sitios turisticos|Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. 
-|HU003      |Filtro por categoria |Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.
-|HU004      |Opciones de inicio de sesion|El usuario puede escoger si quiere iniciar sesión como invitado o registrarse. 
-|HU005      |Contactar Administradores|El usuario puede contactar a los administradores de la pagina o puede dejar un mensaje tanto en la página como por redes sociales. 
-|HU006      |Detalle del sitio turistico|Como usuario, quiero poder ver la información detallada de un sitio ecoturístico (Tarifas) para planificar mejor mi experiencia.
-|HU007      |Calificacion y comentarios|Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones.   
+| HU002     |Visualización de sitios turísticos |Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. 
+|HU003      |Filtro por categoría |Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.
+|HU004      |Opciones de inicio de sesión |El usuario puede escoger si quiere iniciar sesión como invitado o registrarse. 
+|HU005      |Contactar Administradores |El usuario puede contactar a los administradores de la pagina o puede dejar un mensaje tanto en la página como por redes sociales. 
+|HU006      |Detalle del sitio turístico |Como usuario, quiero poder ver la información detallada de un sitio ecoturístico (Tarifas) para planificar mejor mi experiencia.
+|HU007      |Calificación y comentarios |Como turista, quiero poder calificar y dejar comentarios sobre los sitios ecoturísticos que visité para ayudar a otros usuarios a tomar decisiones.   
 |HU008      |
-|HU009      |Registro de Usuarios|Si el usuario se registra podrá ver más cantidad de lugares
-|HU010      |Guardar como favoritos|Como usuario quiero poder guardar algunos de los sitios turísticos como favoritos y así encontrarlos más fácil.
-|HU011      |Compartir sitios en redes sociales|Como usuario, quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos.
-|HU012      |Notificaciones personalizadas|El usuario registrado recibirá notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.
+|HU009      |Registro de Usuarios |Si el usuario se registra podrá ver más cantidad de lugares
+|HU010      |Guardar como favoritos |Como usuario quiero poder guardar algunos de los sitios turísticos como favoritos y así encontrarlos más fácil.
+|HU011      |Compartir sitios en redes sociales |Como usuario, quiero poder compartir información de los sitios ecoturísticos directamente en mis redes sociales para invitar a otros a conocerlos.
+|HU012      |Notificaciones personalizadas |El usuario registrado recibirá notificaciones sobre nuevos sitios, eventos o promociones para estar siempre informado.
 |HU013      |Multiplataforma(Web y Móvil)|Como usuario, quiero poder acceder a la información desde la página web y la app móvil para mayor comodidad y disponibilidad.
-|HU014      |Accesibilidad e inclusion|Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarme y disfrutar de los sitios ecoturísticos.
-|HU015      |Estadisticas de visitas|Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.
+|HU014      |Accesibilidad e inclusión |Como usuario con discapacidad, quiero que la plataforma sea accesible y fácil de navegar para poder informarme y disfrutar de los sitios ecoturísticos.
+|HU015      |Estadísticas de visitas |Como administrador de la plataforma, quiero poder visualizar estadísticas sobre los sitios más visitados y los comentarios para tomar decisiones de promoción.
+
+|Elemento                                |Descripción                           |
+|----------------------------------------|--------------------------------------|
+|Registro de turistas                     |Como turista quiero poder registrarme en la pagina web para acceder a información personalizada y guardar mis sitios favoritos.
+|Criterios de aceptación                  |El usuario puede ver el nombre, descripción, imagen y ubicación de cada sitio turístico.
+                                   |El usuario podrá ver la pagina acomodada a la medida de cualquier dispositivo.
+|.                                        |El usuario podrá dirigirse a los diferentes lugares que disponemos en nuestra página de RisaraldaEcoTurismo.
+|.                                        |El usuario encontrará en la parte superior derecha de la página botones de navegación como lo son: Lugares, Registrarse/Login, Contacto y Reseñas.
