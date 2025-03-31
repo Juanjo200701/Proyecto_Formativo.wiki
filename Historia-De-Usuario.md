@@ -26,7 +26,6 @@
 |                                        |El usuario podrá añadir a favoritos los lugares turísticos que desee. 
 |                                        |Si el usuario tiene algún tipo de discapacidad podrá elegir una opción acorde a su discapacidad.  
 
-
 |Criterio                                |Revisión                                                                                                    |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------|
 |Independiente                           |Cada sección de la página es independiente pero ciertas secciones trabajan de la mano de otras, esto no afectará otras HU.
