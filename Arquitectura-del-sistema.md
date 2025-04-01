@@ -2,6 +2,9 @@
 
 ***diagrama funcional***
 
+![Diagrama de funcionalidad drawio](https://github.com/user-attachments/assets/9cd92912-0738-4674-82d0-ea362447766b)
+
+
 
 ***diagrama de componentes***
 ![Diagrama de componentes2 drawio](https://github.com/user-attachments/assets/4eddbf73-e3c3-403a-8c7d-a14c44b52122)
