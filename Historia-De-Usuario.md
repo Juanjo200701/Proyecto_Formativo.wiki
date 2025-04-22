@@ -1,5 +1,5 @@
-|    ID     |     NOMBRE          |                    RESUMEN                                                                                        |
-|-----------|---------------------|-------------------------------------------------------------------------------------------------------------------|
+|    ID     |     NOMBRE          |                    RESUMEN              |                  RESPONSABLE                                                                                  |
+|-----------|---------------------|------------------------------------------|-------------------------------------------------------------------------|
 | HU001    |Registro de turistas |Como turista, quiero poder registrarme en la página web y la app móvil para acceder a información personalizada.
 | HU002     |Visualización de sitios turísticos |Como usuario, quiero poder ver un listado de los sitios ecoturísticos disponibles en Risaralda con sus fotos y descripciones para elegir los que más me interesan. 
 |HU003      |Filtro por categoría |Como usuario, quiero poder filtrar los sitios ecoturísticos por categorías (ríos, montañas, senderismo, reservas naturales) para encontrar más rápido lo que busco.
