@@ -63,7 +63,7 @@ Ejemplo:
 useEffect(() => {
   fetchUsuarios();
 }, []);
- # Autenticación (Si se implementó)
+ # Autenticación
 
 Puede hacerse con:
 
