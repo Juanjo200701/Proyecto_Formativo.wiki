@@ -1,5 +1,25 @@
-***ramas y flujos de trabajo***
+# Ramas y flujos de trabajo
 
-***guía para contribuir***
+- Actualizar rama principal
+- Crear nueva rama desde main o develop
+- Desarrollar la funcionalidad
+- Hacer commits siguiendo el formato establecido
+- Subir cambios al repositorio
+- Crear Pull Request
+- Revisar código
+- Hacer merge a develop o main
+- Reportar errores
 
-***formato de commits***
+
+# Guía para contribuir
+
+- Tener Git instalado
+
+- Tener Node.js y Composer instalados
+
+- Tener el proyecto clonado
+
+- Configurar variables de entorno
+
+
+# Formato de commits
