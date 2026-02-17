@@ -1,6 +1,6 @@
-# herramientas(prometeus , grafana , etc)
+# Herramientas(prometeus , grafana , etc)
 
 # Monitoreo
 
-# ejemplos de dashboard o métricas criticas
+# Ejemplos de dashboard o métricas criticas
 
