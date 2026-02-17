@@ -1,1 +1,3 @@
-![image](https://github.com/user-attachments/assets/1b1d8cf4-55bb-4fe5-bdc0-d6a8bb53ae5e)
+
+
+<img width="1910" height="904" alt="Captura de pantalla 2026-02-17 102217" src="https://github.com/user-attachments/assets/5febc71a-2859-4c02-91e5-764bf42f3621" />
