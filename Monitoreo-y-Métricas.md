@@ -1,6 +1,6 @@
-***herramientas(prometeus , grafana , etc)***
+# herramientas(prometeus , grafana , etc)
 
-***que es monitoreo y porque***
+# Monitoreo
 
-***ejemplos de dashboard o métricas criticas***
+# ejemplos de dashboard o métricas criticas
 
