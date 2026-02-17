@@ -1,7 +1,9 @@
-***requerimientos previos***
+# Requerimientos previos
 
-***clonación del repositorio***
+- Git
+- MySQL
+- React vite
+- PHP
+- Laravel
 
-***variables de entorno***
-
-***usos del docker(si aplica)***
+# clonación del repositorio
