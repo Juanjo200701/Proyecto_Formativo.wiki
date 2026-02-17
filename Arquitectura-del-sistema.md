@@ -1,4 +1,4 @@
-***diagramas generales como:***
+# diagramas generales
 
 ***diagrama funcional***
 
